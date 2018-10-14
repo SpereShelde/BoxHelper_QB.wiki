@@ -1,1 +1,2 @@
-Welcome to the BoxHelper_QB wiki!
+## 此版本只可用于 qBittorrent
+# 在使用之前请在QB-设置-速度 勾选 “对 µTP 协议进行速度限制” 和 “对传送总开销进行速度限制”!
