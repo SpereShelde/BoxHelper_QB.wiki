@@ -3,6 +3,8 @@
 1. 在目录下创建名为 `站点域名`.json 的文件，并粘贴Cookie，保存退出
 * 例如，登陆 pt.test.org, 导出cookie, 在目录下创建 pt.test.org.json 并粘贴Cookie
 
+---
+
 1. Install this extension: [https://chrome.google.com/webstore/detail/editthiscookie/fngmhnnpilhplaeedifhccceomclgfbg](EditThisCookie)
 1. Log in your website and export cookies to clipboard
 1. Create a file under cookies dir, names WEB-DOMAIN.json, to paste cookis.
