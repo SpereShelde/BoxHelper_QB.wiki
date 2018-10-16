@@ -51,5 +51,5 @@ load: whether load free torrents existed before running BoxHelper
 ---
 
 The cookies needed by BoxHelper can be obtained by Chrome extension:
-1. Install this extension: [https://chrome.google.com/webstore/detail/editthiscookie/fngmhnnpilhplaeedifhccceomclgfbg](EditThisCookie)
+1. Install this extension: [EditThisCookie](https://chrome.google.com/webstore/detail/editthiscookie/fngmhnnpilhplaeedifhccceomclgfbg)
 1. Log in your website and export cookies to clipboard
