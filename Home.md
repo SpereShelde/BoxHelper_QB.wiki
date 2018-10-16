@@ -26,7 +26,7 @@ load: 是否载入在 BoxHelper 运行之前就已经存在的 Free 种，
 Cookie 说明
 
 BoxHelper 所需要的 Cookie 均可通过Chrome 插件获取。
-1. 安装 Chrome 插件：[https://chrome.google.com/webstore/detail/editthiscookie/fngmhnnpilhplaeedifhccceomclgfbg](EditThisCookie)
+1. 安装 Chrome 插件：[EditThisCookie](https://chrome.google.com/webstore/detail/editthiscookie/fngmhnnpilhplaeedifhccceomclgfbg)
 1. 登陆您的站点，使用插件导出Cookie到粘贴板。
 ![cookie](https://i.loli.net/2018/10/16/5bc5fef35bab3.png)
 
