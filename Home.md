@@ -7,7 +7,7 @@ Config.json 说明:
 
 webUI: qBittorrent Web 控制页面的地址,
 
-sessionID: 上述控制页面的 cookie value,
+sessionID: 上述控制页面的 cookie value, ![sessionID](https://i.loli.net/2018/10/16/5bc5fd31619fb.png)
 
 diskLimit: 通过本脚本下载的（即分类为BoxHelper）种子总大小上限，单位是GB,
 
@@ -28,6 +28,7 @@ Cookie 说明
 BoxHelper 所需要的 Cookie 均可通过Chrome 插件获取。
 1. 安装 Chrome 插件：[https://chrome.google.com/webstore/detail/editthiscookie/fngmhnnpilhplaeedifhccceomclgfbg](EditThisCookie)
 1. 登陆您的站点，使用插件导出Cookie到粘贴板。
+![cookie](https://i.loli.net/2018/10/16/5bc5fef35bab3.png)
 
 ---
 
